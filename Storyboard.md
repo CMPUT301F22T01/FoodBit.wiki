@@ -1,4 +1,3 @@
 # User Interface Mockups and Storyboard Sequences:
 
-The link to the Storyboard can be found here: https://www.figma.com/file/5IPoTYF52vjNHo4j1tBzoj/Storyboard
-
+![Storyboard](https://user-images.githubusercontent.com/96276497/195945296-cff4d8cb-f2b4-4bd1-8b99-1012ab80bd15.png)
