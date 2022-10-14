@@ -22,5 +22,5 @@ The homepage to our Foodbit app.
 
   > The Storyboard Sequences and CRC Cards were assigned as separate tasks and then Refined/Finalized and put together. Each Storyboard/CRC Card contains a reference to the relevant User Story suitable to its functionality. 
 
-* The User Interface Mockups and Storyboard Sequences can be found here:
+* The User Interface Mockups and Storyboard Sequences can be found here: https://github.com/CMPUT301F22T01/FoodBit/wiki/Storyboard
 * The CRC cards following the Object-Oriented Analysis can be found here: https://github.com/CMPUT301F22T01/FoodBit/wiki/CRC-Cards
