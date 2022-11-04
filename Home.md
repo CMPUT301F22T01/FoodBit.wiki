@@ -30,6 +30,7 @@ The homepage to our Foodbit app.
   > CRC Card for Database Controller made and updated.
 
 * Deliverables for Project Part 3
+
 **Please be sure to check your run configurations and ensure the Activity is set to Default, not Select Activity**
   1. Addressing Feedback: 
       > Please see changes made above this section pertinent to what was asked from TA feedback. Particularly the use of a database controller
