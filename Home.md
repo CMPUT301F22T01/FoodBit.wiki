@@ -30,8 +30,9 @@ The homepage to our Foodbit app.
   > CRC Card for Database Controller made and updated.
 
 * Deliverables for Project Part 3
+**Please be sure to check your run configurations and ensure the Activity is set to Default, not Select Activity**
   1. Addressing Feedback: 
-      > Please see changes made above this section pertinent to what was asked from TA feedback.
+      > Please see changes made above this section pertinent to what was asked from TA feedback. Particularly the use of a database controller
   2. Code Base of Prototype:
       > Our Project's code base is in the root of our repository(FoodBit). As per our User Stories project board, We have mostly achieved our goals for the midway point, with some partial work being done for the remaining User Stories. For a "done" user narrative, all necessary functionality is present; however, the overall appearance and feel of the application will be customized as we go forward to better match our storyboards.
   3. Code Documentation:
