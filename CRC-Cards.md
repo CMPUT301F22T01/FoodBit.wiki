@@ -19,6 +19,6 @@
 ![ShoppingList](https://user-images.githubusercontent.com/114706858/200046139-2d228f45-5465-4118-973f-048353df0aba.png)
 
 
-![DatabaseController](https://user-images.githubusercontent.com/114706858/200043646-efd7d9a6-3a45-41be-9b72-8b17a55b7a9b.png)
+![MealPlanCRC](https://user-images.githubusercontent.com/59892479/200081269-7c30fb50-56a6-47b8-b053-6d1e6268bec6.png)
 
 
