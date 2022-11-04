@@ -1,8 +1,8 @@
 # CRC Cards following the Object-Oriented Analysis:
-![Ingredient](https://user-images.githubusercontent.com/114706858/195843232-bb6fcd04-66c5-490b-8948-00e523629b6c.png)
+![Ingredient](https://user-images.githubusercontent.com/114626504/200075150-b30dd5e7-0a4c-4549-8ce7-090ee9fc11aa.png)
 
 
-![IngredientStorage](https://user-images.githubusercontent.com/114706858/200043389-5f5c6e4c-11c1-4e62-80a3-f674d4793296.png)
+![IngredientStorage](https://user-images.githubusercontent.com/114626504/200075399-5c080184-a1f3-42ff-993b-606f788b1e77.png)
 
 
 ![Recipe](https://user-images.githubusercontent.com/56865011/200055671-6388b04e-57fb-43a7-918b-bad41010f4f4.png)
