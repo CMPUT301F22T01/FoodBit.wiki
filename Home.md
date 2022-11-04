@@ -38,7 +38,11 @@ The homepage to our Foodbit app.
   3. Code Documentation:
       > Every code file has comments where necessary. Comments are made within the code so that the Javadoc interface documentation can be created by the TA as required.
   4. Test Cases:
-      >
+      > **Unit Testing:**
+          >To enable unit testing, we have fully developed our model classes. Despite the fact that the methods for our Firestore database interaction belong to a model class, Firestore's restrictions prevent us from unit testing Firestore's functionality. As a result, our app's fields and views are integrally linked to Firestore's functionality so that Intent testing can be used to test it.
+
+      > **Intent Testing:**
+          >All of our control classes have undergone thorough Intent testing to test a wide range of edge cases during development. This has proven to be very helpful when making significant changes to the project because it allows you to rerun all of the Intent testing to ensure that nothing has been broken. There is a corresponding Intent test class for each control class. For instance there is a RecipeTests() method in the class which calls another 3 testing methods which test adding a recipe, viewing it's detail, and deleting it respectively. This ensures all of 3 tests are run together everytime we run a UI test, to ensure consistency
   5. Object Oriented Design:
       > The UML Class Diagrams are updated on the Wiki Page: https://github.com/CMPUT301F22T01/FoodBit/wiki/UML-Class-Diagram
   6. Product Backlog:
