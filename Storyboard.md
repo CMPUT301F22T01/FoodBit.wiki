@@ -1,3 +1,4 @@
 # User Interface Mockups and Storyboard Sequences:
 
-![Storyboard](https://user-images.githubusercontent.com/96276497/195949850-73aa82d4-a987-48b2-9490-f3c2c2d7e495.png)
+
+<img width="861" alt="Screen Shot 2022-11-04 at 3 44 30 PM" src="https://user-images.githubusercontent.com/114626504/200079575-fee2bd9f-90d1-429d-9968-2ff8c4c413e7.png">
