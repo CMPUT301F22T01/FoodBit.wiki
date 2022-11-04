@@ -1,3 +1,4 @@
 # UML Class Diagram
+![image](https://user-images.githubusercontent.com/114706858/200080929-90b6968f-75b4-4950-bd78-6e223ee7d8b3.png)
 
-![com CMPUT301F22T01 foodbit](https://user-images.githubusercontent.com/77377148/200053766-40c9115b-2bab-40e1-8aae-c907a82dbbdd.png)
+
