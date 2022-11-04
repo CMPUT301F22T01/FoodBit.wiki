@@ -24,3 +24,35 @@ The homepage to our Foodbit app.
 
 * The User Interface Mockups and Storyboard Sequences can be found here: https://github.com/CMPUT301F22T01/FoodBit/wiki/Storyboard
 * The CRC cards following the Object-Oriented Analysis can be found here: https://github.com/CMPUT301F22T01/FoodBit/wiki/CRC-Cards
+
+## Project Part 3
+* Changes made based on Project Part 2 Feedback:
+  > CRC Card for Database Controller made and updated.
+
+* Deliverables for Project Part 3
+  1. Addressing Feedback: 
+      > Please see changes made above this section pertinent to what was asked from TA feedback.
+  2. Code Base of Prototype:
+      > Our Project's code base is in the root of our repository(FoodBit). As per our User Stories project board, We have mostly achieved our goals for the midway point, with some partial work being done for the remaining User Stories. For a "done" user narrative, all necessary functionality is present; however, the overall appearance and feel of the application will be customized as we go forward to better match our storyboards.
+  3. Code Documentation:
+      > Every code file has comments where necessary. Comments are made within the code so that the Javadoc interface documentation can be created by the TA as required.
+  4. Test Cases:
+      >
+  5. Object Oriented Design:
+      > The UML Class Diagrams are updated on the Wiki Page: https://github.com/CMPUT301F22T01/FoodBit/wiki/UML-Class-Diagram
+  6. Product Backlog:
+      > Our Project Boards for User Stories and Backlogs have been updated consistently as we made progress. User story completion is being tracked in the User Stories Progress Board, along with relevant pull requests being linked. Any additional work that needed to be done for the project that was unrelated to a specific user story will have either been documented in a separate pull request or in the project board Backlogs.
+  7. User Interface Mockups and Storyboard Sequences:
+      > Our UI Mockups and Storyboard Sequences are always updated as needed and can be found on our wiki, under Storyboard: https://github.com/CMPUT301F22T01/FoodBit/wiki/Storyboard
+  8. Sprint Planning and Reviews:
+      > Apart from our weekly meetings during the lab session with our TA, we coordinated over Discord to discuss and assign tasks, and track our progress.
+
+      > User Stories to be completed were tracked on our Project Board User Stories. We maintained communication and coordinated almost daily over Discord. Tasks were assigned individually and pairwise, our practice involved working in our respective branch and then merging to main branch when the
+required functionality is achieved. Often another team member will come in to resolve any merge conflicts and merge the pull request, so the team is looped in at all times, even when someone was facing any issues we discussed over Discord or during our meetings to resolve that at the earliest. In this way, whatever code-base on main is always the most recent functioning version of our app, so steady progress can be easily and effectively tracked. As also shown in commit and pull request history, we tried to complete riskier requirements earlier. 
+  9. Demonstration:
+       > To be done after reading week.
+ 
+       > App Demo will be done in presence of the TA, with the current progress.
+
+  10. Tool Use:
+       > This project was created using GitHub in its entirety, including GitHub Projects, GitHub Actions for our continuous integration, GitHub Wiki for our bookkeeping, and much more.
