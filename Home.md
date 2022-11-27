@@ -62,3 +62,6 @@ required functionality is achieved. Often another team member will come in to re
 
   10. Tool Use:
        > This project was created using GitHub in its entirety, including GitHub Projects, GitHub Actions for our continuous integration, GitHub Wiki for our bookkeeping, and much more.
+
+  Attribution:
+* <a href="https://www.flaticon.com/free-icons/pencil" title="pencil icons">Pencil icons created by Freepik - Flaticon</a>
