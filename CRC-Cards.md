@@ -25,7 +25,7 @@
 
 ![MealPlanCRC](https://user-images.githubusercontent.com/59892479/200069725-2917fa7e-2c2c-435a-83f9-17997185e424.png)
 
-<img width="827" alt="螢幕截圖 2022-11-28 下午3 57 46" src="https://user-images.githubusercontent.com/56865011/204398417-349e3d18-2248-4747-9d0c-aeb8a5b54cba.png">
+<img width="1328" alt="螢幕截圖 2022-11-28 下午3 59 16" src="https://user-images.githubusercontent.com/56865011/204398621-72337d44-d098-4ecc-81de-d1f7c7f1ecbf.png">
 
 ![ShoppingCartFragment](https://user-images.githubusercontent.com/114706858/204394347-9c5792c4-6b4a-4f14-93f3-c26a82e3c391.png)
 
