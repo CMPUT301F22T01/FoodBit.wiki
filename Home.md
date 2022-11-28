@@ -93,7 +93,8 @@ required functionality is achieved. Often another team member will come in to re
   5. Object-Oriented Design:
       > The UML Class Diagrams are updated on the Wiki Page: https://github.com/CMPUT301F22T01/FoodBit/wiki/UML-Class-Diagram
   6. Product Backlog:
-      > Our Project Backlog has been updated consistently as we made progress. User story completion is being tracked in the Backlog Progress Board, with the pull requests being linked to the different branches. Any additional work that needed to be done for the project that was unrelated to a specific user story will have either been documented in a separate pull request or in the project board Backlogs.
+      > Our Project Backlog has been updated consistently as we made progress. User story completion is being tracked in the Backlog Progress Board, with the pull requests being linked to the different branches and some to the Board. Any additional work that needed to be done for the project that was unrelated to a specific user story will have either been documented in a separate pull request or in the project board Backlogs. 
+**Please view the commit/push/pull history to see the progress throughout.**
 
   7. User Interface Mockups and Storyboard Sequences:
       > Our UI Mockups and Storyboard Sequences are always updated as needed and can be found on our wiki, under Storyboard: https://github.com/CMPUT301F22T01/FoodBit/wiki/Storyboard
