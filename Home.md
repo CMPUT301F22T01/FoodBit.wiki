@@ -65,8 +65,55 @@ required functionality is achieved. Often another team member will come in to re
 
 ## Project Part 4
 * Changes made based on Project Part 3 feedback:  
-  > Product Backlog:
+  > Product Backlog: Issued titles to contain some information about the User Stories, for better navigation.
 
+  > Test Cases: 
+      MealPlanTest fixed and added comments where necessary to make it easier to understand. 
+      Names of some of the tests have been changed and the tests have been made shorter
+  
+  > OO Design: UML made consistent with the database
+
+* Deliverables for Project Part 4:
+
+ ** **
+
+  1. Addressing Feedback: 
+      > Please see changes made above this section pertinent to what was asked from TA feedback. Particularly the Product Backlog, Testing, and UML.
+  2. Code Base of Prototype:
+      > Our Project's code base is in the root of our repository(FoodBit). According to our User Stories project board (Backlog), We have achieved our goals for the final submission. All user stories are completed and have functionality present within the app.
+
+  3. Code Documentation:
+      > Every code file has comments where necessary. Comments are made within the code so that the Javadoc interface documentation can be created by the TA as required. Since some changes were made in this project part to some model classes, Javadoc documentation has been updated accordingly.
+  4. Test Cases(needs to be updated):
+      > **Unit Testing:**
+          >To enable unit testing, we have fully developed our model classes. Despite the fact that the methods for our Firestore database interaction belong to a model class, Firestore's restrictions prevent us from unit testing Firestore's functionality. As a result, our app's fields and views are integrally linked to Firestore's functionality so that Intent testing can be used to test it.
+
+      > **Intent Testing:**
+          >All of our control classes have undergone thorough Intent testing to test a wide range of edge cases during development. This has proven to be very helpful when making significant changes to the project because it allows you to rerun all of the Intent testing to ensure that nothing has been broken. There is a corresponding Intent test class for each control class. For instance, there is a RecipeTests() method in the class which calls another 3 testing methods which test adding a recipe, viewing its detail, and deleting it respectively. This ensures all of 3 tests are run together everytime we run a UI test, to ensure consistency
+  5. Object-Oriented Design:
+      > The UML Class Diagrams are updated on the Wiki Page: https://github.com/CMPUT301F22T01/FoodBit/wiki/UML-Class-Diagram
+  6. Product Backlog:
+      > Our Project Backlog has been updated consistently as we made progress. User story completion is being tracked in the Backlog Progress Board, with the pull requests being linked to the different branches. Any additional work that needed to be done for the project that was unrelated to a specific user story will have either been documented in a separate pull request or in the project board Backlogs.
+
+  7. User Interface Mockups and Storyboard Sequences:
+      > Our UI Mockups and Storyboard Sequences are always updated as needed and can be found on our wiki, under Storyboard: https://github.com/CMPUT301F22T01/FoodBit/wiki/Storyboard
+  8. Sprint Planning and Reviews:
+      > Apart from our weekly meetings during the lab session with our TA, we coordinated over Discord to discuss and assign tasks, and track our progress. 
+
+      > User Stories to be completed were tracked on our Project Board Backlog. We maintained communication and coordinated almost daily over Discord. Tasks were assigned individually and pairwise, our practice involved working in our respective branch and then merging to main branch when the
+required functionality is achieved. Often another team member will come in to resolve any merge conflicts and merge the pull request, so the team is looped in at all times, even when someone was facing any issues we discussed over Discord or during our meetings to resolve that at the earliest. In this way, whatever code-base on main is always the most recent functioning version of our app, so steady progress can be easily and effectively tracked. As also shown in commit and pull request history, we tried to complete riskier requirements earlier. 
+  9. Demonstration:
+       > To be done after during assigned Lab time.
+ 
+       > App Demo will be done in presence of the TA, with all the progress.
+
+  10. Tool Use:
+       > This project was created using GitHub in its entirety, including GitHub Projects, GitHub Actions for our continuous integration, GitHub Wiki for our bookkeeping, and much more.
+
+               
+
+
+ 
 
 
 
