@@ -84,7 +84,7 @@ required functionality is achieved. Often another team member will come in to re
 
   3. Code Documentation:
       > Every code file has comments where necessary. Comments are made within the code so that the Javadoc interface documentation can be created by the TA as required. Since some changes were made in this project part to some model classes, Javadoc documentation has been updated accordingly.
-  4. Test Cases(needs to be updated):
+  4. Test Cases:
       > **Unit Testing:**
           >To enable unit testing, we have fully developed our model classes. Despite the fact that the methods for our Firestore database interaction belong to a model class, Firestore's restrictions prevent us from unit testing Firestore's functionality. As a result, our app's fields and views are integrally linked to Firestore's functionality so that Intent testing can be used to test it.
 
