@@ -90,7 +90,7 @@ required functionality is achieved. Often another team member will come in to re
       > **Unit Testing:**
           >To enable unit testing, we have fully developed our model classes. Despite the fact that the methods for our Firestore database interaction belong to a model class, Firestore's restrictions prevent us from unit testing Firestore's functionality. As a result, our app's fields and views are integrally linked to Firestore's functionality so that Intent testing can be used to test it.
 
-      > **Intent Testing:**
+      > **Intent Testing:(Please Test on Pixel 6 Pro)**
           >All of our control classes have undergone thorough Intent testing to test a wide range of edge cases during development with some exceptions. 
 Unfortunately, due to the nature of Android Espresso tests, the instrumented test gets stuck when auto complete text fields are present in a dialog fragment (presumably with multiple fragments on the backstack). More specifically, after this dialog fragment is "drawn", the test will fail to go back to idle state, which prevents the test to move onto the next step. Therefore, requirements that involves manipulating ingredients in a recipe (adding ingredients to, editing ingredients in, and deleting ingredients from a recipe) will not be possible to include in the tests.
 Similarly, since Android espresso is not entitled to operate in the camera app, adding a photo to, editing a photo in, and deleting a photo from a recipe will not be possible to include in the test.
