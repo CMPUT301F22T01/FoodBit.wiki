@@ -75,7 +75,8 @@ required functionality is achieved. Often another team member will come in to re
 
 * Deliverables for Project Part 4:
 
- ** **
+ ** * The User Interface Mockups and Storyboard Sequences can be found here: https://github.com/CMPUT301F22T01/FoodBit/wiki/Storyboard **
+ ** * The CRC cards following the Object-Oriented Analysis can be found here: https://github.com/CMPUT301F22T01/FoodBit/wiki/CRC-Cards **
 
   1. Addressing Feedback: 
       > Please see changes made above this section pertinent to what was asked from TA feedback. Particularly the Product Backlog, Testing, and UML.
